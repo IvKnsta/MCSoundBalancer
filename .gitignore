@@ -196,4 +196,5 @@ cython_debug/
 
 *.json
 checkFiles.txt
+checkFullList.txt
 sounds
